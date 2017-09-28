@@ -12,7 +12,7 @@ Open Python IDLE (you may want to make a shortcut).
 
 Now go under file and click New File. It'll open up a new window named untitled. Now you want to go to this link:
 
-https://raw.githubusercontent.com/matejgoc/Audio/master/paulas.py
+https://raw.githubusercontent.com/matejgoc/Audio/master/Audio.py
 
 Copy and paste everything into that untitled file. 
 
