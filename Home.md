@@ -30,4 +30,4 @@ Your program is good to go! Its fairly intuitive. Select your number option and 
 
 Updating Audio in case a new version comes out:
 
-Go to https://raw.githubusercontent.com/matejgoc/Audio/master/paulas.py again and follow the instructions from that point forward.
+Go to https://raw.githubusercontent.com/matejgoc/Audio/master/paulas.py again and follow the instructions on this page from that point forward.
